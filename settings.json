@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "FalconCraftSMP_Bot",
   "bot-account": {
-    "username": "YourBotUsername",
-    "password": "",
+    "username": "FCSMP_Staff",
+    "password": "FalconCraftSMP",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
-    "version": "",
+    "ip": "FalconCraftSMP.aternos.me",
+    "port": 58122,
+    "version": "26.2",
     "try-creative": false
   },
   "position": {
@@ -73,7 +73,7 @@
   },
   "discord": {
     "enabled": false,
-    "webhookUrl": "YOUR_DISCORD_WEBHOOK_URL_HERE",
+    "webhookUrl": "https://discord.gg/wDbWQUpfg5",
     "events": {
       "connect": true,
       "disconnect": true,
@@ -82,6 +82,6 @@
   },
   "chat": {
     "respond": true,
-    "tpWhitelist": ["YourMinecraftUsername"]
+    "tpWhitelist": ["MR_Bombastic792"]
   }
 }
