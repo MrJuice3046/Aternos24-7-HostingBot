@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
+    "ip": "Jawidparsa.aternos.me",
     "port": 25565,
     "version": "",
     "try-creative": false
