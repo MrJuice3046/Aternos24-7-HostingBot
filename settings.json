@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Fan_Thai",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "boter",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "severTHPTLyNhan.aternos.me",
+    "port": 47733,
     "version": "",
     "try-creative": false
   },
@@ -29,10 +29,11 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 300,
       "messages": [
-        "I'm a regular player",
-        "I like to play Minecraft!"
+        "Chúng mày ơi cứu t!!",
+        "Thằng nào có kc k?",
+        "Mày vừa làm cái qq j v!"
       ]
     },
     "chat-log": true,
