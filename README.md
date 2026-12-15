@@ -115,13 +115,13 @@ Open settings.json and fill in these fields:
 }
 
 "server": {
-  "ip": "your.server.ip",
-  "port": 25565
+  "ip": "Voltssmpcnb.aternos.me.ip",
+  "port": 52888
 }
 
 "utils": {
   "auto-auth": {
-    "enabled": true,
+    "enabled": tru,
     "password": "YourAuthPassword"
   }
 }
