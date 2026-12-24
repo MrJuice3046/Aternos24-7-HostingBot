@@ -115,7 +115,7 @@ Open settings.json and fill in these fields:
 }
 
 "server": {
-  "ip": "your.server.ip",
+  "ip":smp1-LxF.aternos.me:19557
   "port": 25565
 }
 
